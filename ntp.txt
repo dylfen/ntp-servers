@@ -5,10 +5,8 @@ ntp.nmr.dk,77.33.21.8,false,2
 ntp1.itcompliance.dk,80.209.68.118,false,1
 ntp2.itcompliance.dk,185.181.223.169,false,1
 ntp.rxtx.dk,80.248.138.19,false,1
+ntp-public.securepod.org,82.148.168.42,false,2
 
-80.248.138.81
-80.248.138.82
-82.148.168.42
 86.52.112.177
 86.52.118.195
 86.52.51.137
