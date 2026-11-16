@@ -9,16 +9,12 @@ n1.taur.dk,217.198.219.102,true,1
 n10.taur.dk,86.52.118.195,false,2
 ntp.snep.dk,217.198.219.101,false,2
 notica.dk,86.52.112.177,false,1
-
-
 h01.s1.ntp.sonnit.dk,87.104.58.9,false,1
 ntp.mass.dk,91.229.203.9,true,2
+ntp.eushells.com,193.200.91.90,false,2
+ntp3.hojmark.net,213.5.39.34,false,2
 
-
-
-
-193.200.91.90
-213.5.39.34
+ntpn.hojmark.net,92.241.207.71,false,2
 
 IPv6 only:
 ntp5.kasperkp.dk,2a00:1f98:1001::123,true,1
