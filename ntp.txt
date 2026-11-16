@@ -1,0 +1,2 @@
+hostname,ip,nts,stratum
+ntp.martinmoerch.dk,87.63.200.138,false,1
