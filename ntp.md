@@ -1,6 +1,6 @@
-Stratum 1:
-time.dfm.dk - NTS support
-n1.taur.dk - NTS support
+# Stratum 1:
+time.dfm.dk ** - NTS support**
+n1.taur.dk ** - NTS support**
 ntp.martinmoerch.dk
 ntp1.itcompliance.dk
 ntp2.itcompliance.dk
@@ -9,11 +9,11 @@ notica.dk
 h01.s1.ntp.sonnit.dk
 
 IPv6 only:
-ntp5.kasperkp.dk - NTS support
-ipv6ntp1.taur.dk - NTS support
+ntp5.kasperkp.dk ** - NTS support**
+ipv6ntp1.taur.dk ** - NTS support**
 
-Stratum 2:
-ntp.mass.dk - NTS support
+# Stratum 2:
+ntp.mass.dk ** - NTS support**
 ntp.eushells.com
 ntp3.hojmark.net
 ntpn.hojmark.net
