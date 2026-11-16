@@ -1,24 +1,24 @@
-hostname,ip,nts,stratum
-ntp.martinmoerch.dk,87.63.200.138,false,1
-ntp.nmr.dk,77.33.21.8,false,2
-ntp1.itcompliance.dk,80.209.68.118,false,1
-ntp2.itcompliance.dk,185.181.223.169,false,1
-ntp.rxtx.dk,80.248.138.19,false,1
-ntp-public.securepod.org,82.148.168.42,false,2
-n1.taur.dk,217.198.219.102,true,1
-n10.taur.dk,86.52.118.195,false,2
-ntp.snep.dk,217.198.219.101,false,2
-notica.dk,86.52.112.177,false,1
-h01.s1.ntp.sonnit.dk,87.104.58.9,false,1
-ntp.mass.dk,91.229.203.9,true,2
-ntp.eushells.com,193.200.91.90,false,2
-ntp3.hojmark.net,213.5.39.34,false,2
-
-ntpn.hojmark.net,92.241.207.71,false,2
+hostname,nts,stratum
+time.dfm.dk,true,1
+ntp.martinmoerch.dk,false,1
+ntp.nmr.dk,false,2
+ntp1.itcompliance.dk,false,1
+ntp2.itcompliance.dk,false,1
+ntp.rxtx.dk,false,1
+ntp-public.securepod.org,false,2
+n1.taur.dk,true,1
+n10.taur.dk,false,2
+ntp.snep.dk,false,2
+notica.dk,false,1
+h01.s1.ntp.sonnit.dk,false,1
+ntp.mass.dk,true,2
+ntp.eushells.com,false,2
+ntp3.hojmark.net,false,2
+ntpn.hojmark.net,false,2
 
 IPv6 only:
-ntp5.kasperkp.dk,2a00:1f98:1001::123,true,1
-ipv6ntp1.taur.dk,2a00:1f98:1001:6e31:2e74:6175:722e:646b,true,1
+ntp5.kasperkp.dk,true,1
+ipv6ntp1.taur.dk,true,1
 
 time.cloudflare.com
 162.159.200.123
