@@ -3,15 +3,13 @@ ntp.martinmoerch.dk,87.63.200.138,false,1
 
 
 87.63.200.138
-0.dk.pool.ntp.org.	120	IN	A	162.159.200.123
-0.dk.pool.ntp.org.	120	IN	A	80.248.138.81
-0.dk.pool.ntp.org.	120	IN	A	193.200.91.90
-
-1.dk.pool.ntp.org@1.1.1.1 (Cloudflare):  Copy results to clipboard
-1.dk.pool.ntp.org.	120	IN	A	82.148.168.42
-1.dk.pool.ntp.org.	120	IN	A	80.248.138.82
-1.dk.pool.ntp.org.	120	IN	A	80.248.138.19
-1.dk.pool.ntp.org.	120	IN	A	77.33.21.8
+162.159.200.123
+80.248.138.81
+193.200.91.90
+82.148.168.42
+80.248.138.82
+80.248.138.19
+77.33.21.8
 
 2.dk.pool.ntp.org@1.1.1.1 (Cloudflare):  Copy results to clipboard
 2.dk.pool.ntp.org.	120	IN	A	185.181.223.169
@@ -27,7 +25,7 @@ ntp.martinmoerch.dk,87.63.200.138,false,1
 
 dk.pool.ntp.org@1.1.1.1 (Cloudflare):  Copy results to clipboard
 dk.pool.ntp.org.	120	IN	A	87.104.58.9
-dk.pool.ntp.org.	120	IN	A	80.248.138.81
+dk.pool.ntp.org.	120	IN	A	80.248.138.81(
 dk.pool.ntp.org.	120	IN	A	162.159.200.1
 dk.pool.ntp.org.	120	IN	A	213.5.39.34
 
