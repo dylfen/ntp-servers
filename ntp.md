@@ -1,43 +1,69 @@
-# Stratum 1:
-time.dfm.dk - NTS support
+-No smear servers-
+# Denmark 
+### Stratum 1:
+- time.dfm.dk   - NTS support
+- n1.taur.dk   - NTS support
+- ntp.martinmoerch.dk
+- ntp1.itcompliance.dk
+- ntp2.itcompliance.dk
+- ntp.rxtx.dk
+- notica.dk
+- h01.s1.ntp.sonnit.dk
 
-n1.taur.dk - NTS support
+#### IPv6 only:
+- ntp5.kasperkp.dk   - NTS support
+- ipv6ntp1.taur.dk   - NTS support
 
-ntp.martinmoerch.dk
+### Stratum 2:
+- ntp.mass.dk   - NTS support
+- ntp.eushells.com
+- ntp3.hojmark.net
+- ntpn.hojmark.net
+- ntp.nmr.dk
+- ntp-public.securepod.org
+- n10.taur.dk
+- ntp.snep.dk
 
-ntp1.itcompliance.dk
+# Sweden - Stratum 1
+- ntp.netnod.se - Pool Hostname 
+- gbg1.ntp.netnod.se
+- gbg2.ntp.netnod.se
+- lul1.ntp.netnod.se
+- lul2.ntp.netnod.se
+- mmo1.ntp.netnod.se
+- mmo2.ntp.netnod.se
+- sth1.ntp.netnod.se
+- sth2.ntp.netnod.se
+- sth3.ntp.netnod.se
+- sth4.ntp.netnod.se
+- svl1.ntp.netnod.se
+- svl2.ntp.netnod.se
 
-ntp2.itcompliance.dk
+# Germany - Stratum 1
+- ptbtime1.ptb.de
+- ptbtime2.ptb.de
+- ptbtime3.ptb.de
+- ptbtime4.ptb.de
 
-ntp.rxtx.dk
+- ovh.ntp-pool.rdem-systems.com - Pool Hostname
+- ntp-7.rdem-systems.com
+- ntp-13.rdem-systems.com
 
-notica.dk
-
-h01.s1.ntp.sonnit.dk
-
-
-## IPv6 only:
-ntp5.kasperkp.dk - NTS support
-
-ipv6ntp1.taur.dk - NTS support
-
-# Stratum 2:
-ntp.mass.dk - NTS support
-
-ntp.eushells.com
-
-ntp3.hojmark.net
-
-ntpn.hojmark.net
-
-ntp.nmr.dk
-
-ntp-public.securepod.org
-
-n10.taur.dk
-
-ntp.snep.dk
+# Netherlands - Stratum 1
+- time1.ams-ix.net
+- time2.ams-ix.net
+  
+- ntp1.time.nl
+- ntp2.time.nl
+  
+- ntppool1.time.nl
+- ntppool2.time.nl
+- ntppool3.time.nl
+- ntppool4.time.nl
 
 
+# Norway - Stratum 1
+- ntp.justervesenet.no 
 
-time.cloudflare.com (162.159.200.1 + 162.159.200.123)
+# Global
+- time.cloudflare.com  (Stratum 3)
