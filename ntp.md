@@ -50,12 +50,16 @@
 - ntp-13.rdem-systems.com
 
 # Netherlands - Stratum 1
+- time.esa.int
+  
 - time1.ams-ix.net
 - time2.ams-ix.net
-  
+
+- ntp.time.nl - Pool Hostname
 - ntp1.time.nl
 - ntp2.time.nl
   
+- ntppool.time.nl - Pool Hostname
 - ntppool1.time.nl
 - ntppool2.time.nl
 - ntppool3.time.nl
