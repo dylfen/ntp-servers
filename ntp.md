@@ -39,12 +39,14 @@
 - svl1.ntp.netnod.se
 - svl2.ntp.netnod.se
 
-# Germany - Stratum 1
+# Germany
+### Stratum 1
 - ptbtime1.ptb.de
 - ptbtime2.ptb.de
 - ptbtime3.ptb.de
 - ptbtime4.ptb.de
 
+### Stratum 2
 - ovh.ntp-pool.rdem-systems.com - Pool Hostname
 - ntp-7.rdem-systems.com
 - ntp-13.rdem-systems.com
@@ -70,4 +72,6 @@
 - ntp.justervesenet.no 
 
 # Global
+
+- time.euro.apple.com  (Stratum 1)
 - time.cloudflare.com  (Stratum 3)
