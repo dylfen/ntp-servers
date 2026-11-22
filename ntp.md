@@ -51,6 +51,12 @@
 - ntp-7.rdem-systems.com
 - ntp-13.rdem-systems.com
 
+- ntp.hetzner.de - Pool Hostname - NTS Support
+- ntp1.hetzner.de
+- ntp2.hetzner.de
+- ntp3.hetzner.de
+
+  
 # Netherlands - Stratum 1
 - time.esa.int
   
@@ -61,7 +67,7 @@
 - ntp1.time.nl
 - ntp2.time.nl
   
-- ntppool.time.nl - Pool Hostname
+- ntppool.time.nl - Pool Hostname - NTS Support
 - ntppool1.time.nl
 - ntppool2.time.nl
 - ntppool3.time.nl
