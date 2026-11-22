@@ -59,6 +59,10 @@
   
 # Netherlands - Stratum 1
 - time.esa.int
+
+- ntp.ripe.net
+- ntp0.ripe.net
+- ntp1.ripe.net
   
 - time1.ams-ix.net
 - time2.ams-ix.net
