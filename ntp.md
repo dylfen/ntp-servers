@@ -3,6 +3,7 @@
 ### Stratum 1:
 - time.dfm.dk   - NTS support
 - n1.taur.dk   - NTS support
+- ntp1.tele.dk
 - ntp.martinmoerch.dk
 - ntp1.itcompliance.dk
 - ntp2.itcompliance.dk
@@ -16,6 +17,7 @@
 
 ### Stratum 2:
 - ntp.mass.dk   - NTS support
+- ntp2.tele.dk
 - ntp.eushells.com
 - ntp3.hojmark.net
 - ntpn.hojmark.net
