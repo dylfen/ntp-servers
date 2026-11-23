@@ -25,6 +25,14 @@
 - ntp.snep.dk
 
 # Sweden - Stratum 1
+- nts1.ri.se - NTS Support
+- nts2.ri.se - NTS Support
+ 
+- ntp1.sp.se
+- ntp2.sp.se
+- ntp3.sp.se
+- ntp4.sp.se
+
 - ntp.netnod.se - Anycast Hostname 
 - gbg1.ntp.netnod.se
 - gbg2.ntp.netnod.se
