@@ -25,7 +25,7 @@
 - ntp.snep.dk
 
 # Sweden - Stratum 1
-- ntp.netnod.se - Pool Hostname 
+- ntp.netnod.se - Anycast Hostname 
 - gbg1.ntp.netnod.se
 - gbg2.ntp.netnod.se
 - lul1.ntp.netnod.se
