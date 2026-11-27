@@ -29,12 +29,12 @@
 # Sweden - Stratum 1
 - nts1.ri.se - NTS Support
 - nts2.ri.se - NTS Support
- 
+#
 - ntp1.sp.se
 - ntp2.sp.se
 - ntp3.sp.se
 - ntp4.sp.se
-
+#
 - nts.netnod.se  - Anycast Hostname - NTS Support
 - gbg1.nts.netnod.se
 - gbg2.nts.netnod.se
@@ -48,7 +48,7 @@
 - sth4.nts.netnod.se
 - svl1.nts.netnod.se
 - svl2.nts.netnod.se
-  
+#
 - ntp.netnod.se - Anycast Hostname 
 - gbg1.ntp.netnod.se
 - gbg2.ntp.netnod.se
@@ -74,7 +74,7 @@
 - ovh.ntp-pool.rdem-systems.com - Pool Hostname
 - ntp-7.rdem-systems.com
 - ntp-13.rdem-systems.com
-
+#
 - ntp.hetzner.de - Pool Hostname - NTS Support
 - ntp1.hetzner.de
 - ntp2.hetzner.de
@@ -83,29 +83,27 @@
   
 # Netherlands - Stratum 1
 - time.esa.int
-
+#
 - ntp.ripe.net
 - ntp0.ripe.net
 - ntp1.ripe.net
-  
+#  
 - time1.ams-ix.net
 - time2.ams-ix.net
-
+#
 - ntp.time.nl - Pool Hostname
 - ntp1.time.nl
 - ntp2.time.nl
-  
+# 
 - ntppool.time.nl - Pool Hostname - NTS Support
 - ntppool1.time.nl
 - ntppool2.time.nl
 - ntppool3.time.nl
 - ntppool4.time.nl
 
-
 # Norway - Stratum 1
 - ntp.justervesenet.no 
 
 # Global
-
 - time.euro.apple.com  (Stratum 1)
 - time.cloudflare.com  (Stratum 3)
