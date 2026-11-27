@@ -10,6 +10,7 @@
 - ntp.rxtx.dk
 - notica.dk
 - h01.s1.ntp.sonnit.dk
+- time.bytopia.dk
 
 #### IPv6 only:
 - ntp5.kasperkp.dk   - NTS support
@@ -18,13 +19,6 @@
 ### Stratum 2:
 - ntp.mass.dk   - NTS support
 - ntp2.tele.dk
-- ntp.eushells.com
-- ntp3.hojmark.net
-- ntpn.hojmark.net
-- ntp.nmr.dk
-- ntp-public.securepod.org
-- n10.taur.dk
-- ntp.snep.dk
 
 # Sweden - Stratum 1
 - nts1.ri.se - NTS Support
