@@ -35,7 +35,8 @@
 - ntp3.sp.se
 - ntp4.sp.se
 ***
-- nts.netnod.se  - Anycast Hostname - NTS Support
+<details>
+<summary> nts.netnod.se  - Anycast Hostname - NTS Support</summary>
 - gbg1.nts.netnod.se
 - gbg2.nts.netnod.se
 - lul1.nts.netnod.se
@@ -48,8 +49,11 @@
 - sth4.nts.netnod.se
 - svl1.nts.netnod.se
 - svl2.nts.netnod.se
+</details>
 ***
-- ntp.netnod.se - Anycast Hostname 
+<details>
+<summary> ntp.netnod.se - Anycast Hostname</summary> 
+
 - gbg1.ntp.netnod.se
 - gbg2.ntp.netnod.se
 - lul1.ntp.netnod.se
@@ -62,6 +66,7 @@
 - sth4.ntp.netnod.se
 - svl1.ntp.netnod.se
 - svl2.ntp.netnod.se
+</details>
 
 # Germany
 ### Stratum 1
@@ -71,15 +76,19 @@
 - ptbtime4.ptb.de - NTS Support
 
 ### Stratum 2
-- ovh.ntp-pool.rdem-systems.com - Pool Hostname
+<details>
+<summary> ovh.ntp-pool.rdem-systems.com - Pool Hostname</summary>
 - ntp-7.rdem-systems.com
 - ntp-13.rdem-systems.com
+</details>
 ***
-- ntp.hetzner.de - Pool Hostname - NTS Support
+<details>
+<summary> ntp.hetzner.de - Pool Hostname - NTS Support</summary>
 - ntp1.hetzner.de
 - ntp2.hetzner.de
 - ntp3.hetzner.de
-  
+</details>
+
 # Netherlands - Stratum 1
 - time.esa.int
 ***
@@ -90,16 +99,20 @@
 - time1.ams-ix.net
 - time2.ams-ix.net
 ***
-- ntp.time.nl - Pool Hostname
+<details>
+<summary> ntp.time.nl - Pool Hostname </summary>
 - ntp1.time.nl
 - ntp2.time.nl
+</details>
 ***
-- ntppool.time.nl - Pool Hostname - NTS Support
+<details>
+<summary> ntppool.time.nl - Pool Hostname - NTS Support </summary>
 - ntppool1.time.nl
 - ntppool2.time.nl
 - ntppool3.time.nl
 - ntppool4.time.nl
-
+</details>
+  
 # Norway - Stratum 1
 - ntp.justervesenet.no 
 
