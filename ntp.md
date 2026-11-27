@@ -35,6 +35,20 @@
 - ntp3.sp.se
 - ntp4.sp.se
 
+- nts.netnod.se  - Anycast Hostname - NTS Support
+- gbg1.nts.netnod.se
+- gbg2.nts.netnod.se
+- lul1.nts.netnod.se
+- lul2.nts.netnod.se
+- mmo1.nts.netnod.se
+- mmo2.nts.netnod.se
+- sth1.nts.netnod.se
+- sth2.nts.netnod.se
+- sth3.nts.netnod.se
+- sth4.nts.netnod.se
+- svl1.nts.netnod.se
+- svl2.nts.netnod.se
+  
 - ntp.netnod.se - Anycast Hostname 
 - gbg1.ntp.netnod.se
 - gbg2.ntp.netnod.se
@@ -51,10 +65,10 @@
 
 # Germany
 ### Stratum 1
-- ptbtime1.ptb.de
-- ptbtime2.ptb.de
-- ptbtime3.ptb.de
-- ptbtime4.ptb.de
+- ptbtime1.ptb.de - NTS Support
+- ptbtime2.ptb.de - NTS Support
+- ptbtime3.ptb.de - NTS Support
+- ptbtime4.ptb.de - NTS Support
 
 ### Stratum 2
 - ovh.ntp-pool.rdem-systems.com - Pool Hostname
