@@ -37,6 +37,7 @@
 ***
 <details>
 <summary> nts.netnod.se  - Anycast Hostname - NTS Support</summary>
+  
 - gbg1.nts.netnod.se
 - gbg2.nts.netnod.se
 - lul1.nts.netnod.se
@@ -78,12 +79,14 @@
 ### Stratum 2
 <details>
 <summary> ovh.ntp-pool.rdem-systems.com - Pool Hostname</summary>
+  
 - ntp-7.rdem-systems.com
 - ntp-13.rdem-systems.com
 </details>
 ***
 <details>
 <summary> ntp.hetzner.de - Pool Hostname - NTS Support</summary>
+  
 - ntp1.hetzner.de
 - ntp2.hetzner.de
 - ntp3.hetzner.de
@@ -101,12 +104,14 @@
 ***
 <details>
 <summary> ntp.time.nl - Pool Hostname </summary>
+  
 - ntp1.time.nl
 - ntp2.time.nl
 </details>
 ***
 <details>
 <summary> ntppool.time.nl - Pool Hostname - NTS Support </summary>
+  
 - ntppool1.time.nl
 - ntppool2.time.nl
 - ntppool3.time.nl
